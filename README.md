@@ -11,7 +11,7 @@
 
 ---
 
-**Leap** turns the heart-rate, sleep and HRV data from an **Amazfit Helio Strap** (or another watch or ring through Health Connect) into three daily scores, and tells you what to do with them:
+**Leap** turns the heart-rate, sleep and HRV data from an **Amazfit Helio Strap** (or another watch or ring through Health Connect) into three daily scores, and tells you what to do with them. With only a phone, the journal, breathing, sounds, logs and weather still work.
 
 | | |
 |---|---|
@@ -19,9 +19,9 @@
 | 🔵 **Sleep** | what you slept vs. what you needed, sleep debt, stages, consistency |
 | 🟣 **Strain** 0–21 | minute-by-minute heart rate, plus every workout |
 
-Then it helps you **change one habit at a time**: it finds the habit that moves *your* recovery the most, turns it into a simple plan, checks it each night, and shows you the payoff on your own numbers.
+Then it helps you **change one small thing at a time**: each week it looks back, shows what lined up with your better days, and gives you one thing to try.
 
-No account. No subscription. No cloud. Leap reads your data on your phone and keeps it there.
+No account. No subscription. No server of its own. Leap scores your data on your phone. [PRIVACY.md](PRIVACY.md) lists the few things that can leave it.
 
 <p align="center">
   <picture>
@@ -31,64 +31,35 @@ No account. No subscription. No cloud. Leap reads your data on your phone and ke
 </p>
 
 <p align="center">
-  <img src="docs/screens/styles.png" width="100%" alt="Five ways to see the same day: circles, window, constellation, energy tide, ranges">
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/screens/today_focus_morning.png">
-    <img src="docs/screens_light/today_focus_morning.png" width="24%" alt="Today">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/screens/patterns_ai.png">
-    <img src="docs/screens_light/patterns_ai.png" width="24%" alt="Patterns">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/screens/evening.png">
-    <img src="docs/screens_light/evening.png" width="24%" alt="Evening">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/screens/forecast.png">
-    <img src="docs/screens_light/forecast.png" width="24%" alt="Tomorrow forecast">
-  </picture>
+  <img src="docs/screens/home.jpg" width="24%" alt="Home: Leap Age, weather and recovery">
+  <img src="docs/screens/recovery.jpg" width="24%" alt="Recovery and what moved it">
+  <img src="docs/screens/train.jpg" width="24%" alt="Strain today and a suggested session">
+  <img src="docs/screens/trends.jpg" width="24%" alt="Trends and the month">
 </p>
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/screens/today.png">
-    <img src="docs/screens_light/today.png" width="24%" alt="Three rings">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/screens/live_now.png">
-    <img src="docs/screens_light/live_now.png" width="24%" alt="Live heart rate">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/screens/today_calm.png">
-    <img src="docs/screens_light/today_calm.png" width="24%" alt="Calm mode">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/screens/trends.png">
-    <img src="docs/screens_light/trends.png" width="24%" alt="Trends">
-  </picture>
+  <img src="docs/screens/breathe.jpg" width="24%" alt="Breathing exercises">
+  <img src="docs/screens/leap_age.jpg" width="24%" alt="Leap Age and what drives it">
+  <img src="docs/screens/peak_flow.jpg" width="24%" alt="Peak flow log">
+  <img src="docs/screens/phone_only.jpg" width="24%" alt="Home with only a phone">
 </p>
 <p align="center"><sub>Screens show made-up demo data. The accuracy figures come from one real Whoop export.</sub></p>
 
 ## Features
 
-**Change one habit at a time** (new in 0.2)
-- **Your #1 lever**: Leap compares your own nights and finds what lines up best with a good recovery (for example "asleep 7½ hours or more: 70% vs 58%")
-- **One if-then plan** ("When it's 9:45 PM, I head to bed"), one quiet nudge at that time, and a nightly check. The strap checks sleep habits by itself
-- **The payoff on your numbers**: recovery after the nights you did it vs the nights you didn't
-- **Weekly review**: three strong weeks and the habit "graduates"; a hard week makes the plan smaller, not you a failure. No streaks, no shame: "never miss twice"
-- **1-minute lessons**: what your most unusual number today means, what moves it, and one thing to try
+**Change one small thing at a time**
+- **Your week**: how it went, what lined up with your better days, and one small thing to try. It comes from your own history: a clue, not proof
+- **One tap to start it**. The next look back says what came of it. No shame when a week is hard
 
 **Every day**
-- **Today**: three rings and one call for the day ("push", "steady" or "recover") with a strain target and a session; if Leap holds you back, it says why
-- **Pick your tiles**: choose which body numbers show (HRV, resting HR, breathing, skin temp, blood oxygen, steps, sleep debt…)
-- **Calm mode**: only your rings and one next step. Built to cut down on compulsive checking
+- **Home**: your recovery and one call for the day ("push", "steady" or "rest") with a strain target
+- **Morning page**: last night, the day ahead and what to do first
+- **Calm mode**: one thing at a time. Built to cut down on compulsive checking
+- **Weather**: rain, air, what to wear, and severe weather alerts in the US
 - **Live heart rate**: a beating bpm pill on every screen while Leap is open, and a Live page with zone, calories per minute, energy and more
 - **Any heart-rate device**: stream from the Helio Strap, or pick any chest strap or arm band that speaks the standard Bluetooth heart-rate service. Chest straps also give beat-to-beat timing, and with one Leap shows live HRV
 - **Breathe**: paced breathing that measures how far your heart rate swings with each breath, before and after
-- Five score styles, three themes (Graphite, Space black, Space white), a home-screen widget and a story-size share card
+- **Sounds** for sleep, focus and calm
+- Three themes (Dark, True black, White), a home-screen widget and a share card
 
 **Training**
 - **Today's session**: a suggested workout from your recovery, your last 7 days' load and the sports you actually do
@@ -105,12 +76,14 @@ No account. No subscription. No cloud. Leap reads your data on your phone and ke
 - Experiments: test one change (say, magnesium) on balanced on/off days
 - Weekly report, Trends you can scrub with a finger, Leap Age
 - **Build your own score** from 11 inputs, and check whether it means anything
-- Optional AI coach (Claude, ChatGPT or Gemini) with your own key: one tap from Today, knows today's call and your focus habit
+- Optional AI coach (Grok, Claude, ChatGPT or Gemini) with your own key
 
 **Health extras**
+- Logs for medication, food and blood pressure
 - Overnight blood oxygen and finger-oximeter spot checks
 - Peak-flow tracking with asthma-plan zones (imports the ePEF app)
-- Health Connect: send your scores out, or read another wearable in
+- Health Connect both ways: send your nights and workouts out, or read another wearable in
+- An encrypted backup on your phone every day
 
 ## How it works
 
@@ -131,17 +104,21 @@ Leap never talks to Amazfit's servers. It reads the database that [Gadgetbridge]
 **With a Helio Strap**
 
 2. Pair the strap with **Gadgetbridge** (you need the strap's auth key; see the Gadgetbridge docs for Zepp OS devices).
-3. In Gadgetbridge: turn on **auto-export** of the database to a folder, and turn on the **Intent API** sync and export triggers.
-4. In Leap: **Settings → Gadgetbridge folder**, choose that export folder.
+3. In Gadgetbridge: turn on **auto-export** of the database to a folder, and turn on the **Intent API** sync and export triggers. For the wake buzz on the strap, also allow debug commands.
+4. In Leap: pick **Amazfit or Helio strap** in the setup and choose that export folder. Later it is under **You → Strap**.
 5. Wear the strap for about a week; recovery needs a baseline. (On first open, Leap shows this setup as a checklist and ticks steps off as you go. A first habit starts right away; your own #1 lever comes after about 3 weeks.)
 
 **With another watch or ring**
 
-2. Let your device's app (Samsung Health, Fitbit, Oura, Garmin…) share with **Health Connect**.
-3. In Leap: **Settings → Other wearable → Read from Health Connect**, and allow the permissions (allow "past data" for more than 30 days).
+2. Let your device's app (Samsung Health, Google Health, Oura, Garmin…) share with **Health Connect**. In Google Health, which was Fitbit, it is under **Connections → Partner apps**.
+3. In Leap: pick **Another watch or app** in the setup, or open **You → Watch and health data** later, and allow the permissions (allow "past data" for more than 30 days).
 4. Leap shows what it found for each metric. Scores settle after about two weeks.
 
 Have a Whoop export? Import the ZIP in Settings to keep your history and personalise the scores.
+
+## Stay updated
+
+[Obtainium](https://github.com/ImranR98/Obtainium) can install new versions for you. Add this address to it: `https://github.com/h0tman5/leap`. An update installs over the old version and keeps your data.
 
 ## Accuracy, honestly
 
@@ -154,9 +131,11 @@ Have a Whoop export? Import the ZIP in Settings to keep your history and persona
 
 ## Privacy
 
-- Your health data stays on your phone. Nothing is uploaded unless you turn on Health Connect sync or the AI coach.
-- The AI coach is off until you add your own API key. It sends a short summary of your numbers (no raw data) only to the provider you choose. Keys are encrypted with the Android Keystore.
-- No accounts, analytics, trackers or ads.
+- Leap has no account and no server of its own. There are no ads and no trackers.
+- The Coach is off until you add your own AI key. Then it sends what it needs to the AI company you picked.
+- Weather sends a rough place and no health data.
+
+The full list is in [PRIVACY.md](PRIVACY.md).
 
 ## Feedback
 
@@ -164,7 +143,7 @@ Found a bug or have an idea? [Open an issue](../../issues). Device reports (whic
 
 ## Disclaimer
 
-Leap is free to download and use. The app's source code is not public. Leap is an independent project and **not a medical device**. Don't use it to diagnose or treat anything. It is not affiliated with or endorsed by WHOOP, Amazfit / Zepp Health or Gadgetbridge; those names only describe compatibility.
+Leap is free to download and use. The app's source code is not public. See [LICENSE](LICENSE) and [PRIVACY.md](PRIVACY.md). Leap is an independent project and **not a medical device**. Don't use it to diagnose or treat anything. It is not affiliated with or endorsed by WHOOP, Amazfit / Zepp Health or Gadgetbridge; those names only describe compatibility.
 
 ## Credits
 
