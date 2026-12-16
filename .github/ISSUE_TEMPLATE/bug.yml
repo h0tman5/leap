@@ -15,13 +15,13 @@ body:
     id: steps
     attributes:
       label: Steps to reproduce
-      placeholder: "1. Open Today\n2. Tap ...\n3. ..."
+      placeholder: "1. Open Home\n2. Tap ...\n3. ..."
   - type: input
     id: version
     attributes:
       label: Leap version
-      description: Settings → About, or the APK file name
-      placeholder: "0.1.0"
+      description: The number in the APK file name, or in Android Settings → Apps → Leap
+      placeholder: "0.9.33"
     validations: { required: true }
   - type: dropdown
     id: source
