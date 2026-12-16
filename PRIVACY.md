@@ -9,7 +9,9 @@ Leap has no account and no server of its own. Your data stays on your phone, exc
 - **Weather and air quality** send a rough place to the weather services. No health data goes with it.
 - **Only if you set them up:** a morning summary goes to the link you paste, and goals go to Superfocus.
 - **A problem report** opens on GitHub. Anyone can read it after you post it.
-- **Android's own backup**, if it is on, keeps a copy of Leap's settings and logs with Google.
+- **Android's own backup**, if it is on, keeps a copy of Leap's settings and logs with Google, without your cycle log.
+
+**Your cycle log** is off until you turn it on. It is only what you type, and it stays on this phone. The Coach, notifications, widgets and problem reports do not read it. It goes into Leap's encrypted backup and your export only when you switch that on. "Share my log" sends dates only, and only when you tap it.
 
 **What Leap writes for other apps**
 

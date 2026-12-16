@@ -90,6 +90,7 @@ No account. No subscription. No server of its own. Leap scores your data on your
 
 **Health logs**
 - **Medication, food, blood pressure, peak flow** and finger-oximeter checks
+- **Cycle**: a private period log with an estimate for the next one. Off until you turn it on. Not birth control
 - **A 30-day page for your doctor** as a PDF
 
 **Yours**
