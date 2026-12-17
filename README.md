@@ -6,6 +6,7 @@
   <a href="../../releases/latest"><b>⬇ Download Leap</b></a> ·
   <a href="#see-it-move">See it move</a> ·
   <a href="#getting-started">Get started</a> ·
+  <a href="#works-with">Works with</a> ·
   <a href="#features">Features</a> ·
   <a href="#accuracy-honestly">Accuracy</a> ·
   <a href="PRIVACY.md">Privacy</a>
@@ -17,7 +18,9 @@
   <img src="https://img.shields.io/badge/price-free-34d399?labelColor=0b1014&style=flat-square" alt="Free">
 </p>
 
-**Leap** is a free Android app. It turns heart rate, sleep and HRV from an **Amazfit Helio Strap**, or another watch or ring through **Health Connect**, into three daily scores. Then it tells you what to do with them.
+**Your strap. Your ring. Your watch. One app.**
+
+**Leap** is a free Android app. It turns heart rate, sleep and HRV from the device you already own into three daily scores. Then it tells you what to do with them. You don't have to buy a certain brand or pay every month.
 
 | | |
 |---|---|
@@ -26,6 +29,8 @@
 | 🟣 **Strain** 0–21 | minute-by-minute heart rate, plus every workout |
 
 **No strap or watch?** Leap still works with only your phone: breathing, sounds, journal, medication log, bedtime plan and weather.
+
+The goal: **any strap or ring, straight into Leap**, with no helper app in between. [See what works today](#works-with).
 
 No account. No subscription. No server of its own. Leap scores your data on your phone. [PRIVACY.md](PRIVACY.md) lists the few things that can leave it.
 
@@ -58,6 +63,23 @@ No account. No subscription. No server of its own. Leap scores your data on your
 </table>
 
 <p align="center"><sub>All screens show made-up data.</sub></p>
+
+## Works with
+
+| Your device | How it gets into Leap | Today |
+|---|---|---|
+| **Amazfit Helio Strap** | Through the free app Gadgetbridge | ✅ Works |
+| **Watches and rings** that share with Health Connect | Through Health Connect | ✅ Works. You get what your device's app shares |
+| **Heart-rate straps** with standard Bluetooth | Straight into Leap | ✅ Live heart rate. Live HRV too, if the strap sends beat-to-beat timing |
+| **Whoop export file** | Import the ZIP | ✅ Works, for your history |
+| **Only a phone** | Nothing to connect | ✅ Works, without recovery scores |
+| **Helio Strap, without Gadgetbridge** | Straight into Leap | 🔨 Being built |
+| **Whoop 4.0 and 5.0** | Straight into Leap | 🔨 Being built. Not tested on a real strap yet |
+| **More straps and rings** | Straight into Leap, where the device allows it | 💡 Planned |
+
+Some makers keep their device closed. For those, Health Connect stays the way in.
+
+**Do you own a strap or ring that you want in Leap?** [Tell us which one](../../issues). People who can test a real device decide what comes next.
 
 ## Features
 
