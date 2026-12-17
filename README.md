@@ -83,43 +83,116 @@ Some makers keep their device closed. For those, Health Connect stays the way in
 
 ## Features
 
-**Every morning**
-- **Morning page**: last night, the day ahead and what to do first
-- **One call for the day**: push, steady or rest, with a strain target
-- **Weather**: the next 24 hours, what to wear, the best time for a run, and severe weather alerts in the US
+The short tour first. [How the deep parts work](#how-deep-it-goes) is below.
 
-**Training**
-- **Today's session**: a suggested workout from your recovery, your last 7 days and the sports you do
-- **Live workouts**: strain builds in real time, with heart-rate zones. It keeps going with the screen off
-- **Live heart rate** from the Helio Strap, or from any strap with the standard Bluetooth heart-rate service
-- **Workout history** with names, effort and notes
+| | |
+|---|---|
+| ☀️ **Morning** | A morning page, one call for the day (push, steady or rest), a strain target, weather and what to wear |
+| 🏃 **Training** | A suggested session, live workouts with heart-rate zones, gym log, intervals, workout history |
+| 🌙 **Sleep** | Stages, sleep need, sleep debt, regular bedtimes, a bedtime plan, sounds, a wake buzz on the Helio Strap |
+| 🩸 **Cycle** | A private period log, a calendar, and an estimate for the next period |
+| 🫁 **Health logs** | Medication, finger oximeter, peak flow, reliever puffs, blood pressure, food, caffeine, air quality |
+| 🧠 **Calm** | Guided breathing, short meditations, a calm mode that shows one thing at a time |
+| 🔬 **Your patterns** | What lines up with your better days, fair tests of one habit, tomorrow's forecast |
+| 💬 **Coach** | Optional AI coach, by text or voice, with your own key |
+| 🔒 **Yours** | Encrypted backup, export of everything, a PDF for your doctor, three themes, widgets |
 
-**Sleep**
-- **Sleep page**: stages, need, debt, and how steady your nights are
-- **Plan tonight**: a bedtime from your sleep need and today's strain. Move the slider to see the effect on tomorrow
-- **Strap buzz**: the wake alarm can buzz the Helio Strap
-- **Sounds** for sleep, focus and calm, with a timer
+## How deep it goes
 
-**One small thing at a time**
-- **Your week**: how it went, what lined up with your better days, and one thing to try
-- **Fair test**: test one change on balanced on and off days
-- **Journal**: a few taps. Leap shows what lines up with your recovery. A clue, not proof
-- **Leap Age and levels**: an estimate of how your last 30 days compare with your age
+Leap tells you what is **measured**, what it **worked out**, and what is only an **estimate**. The same list is in the app, under "How Leap works this out".
 
-**Calm**
-- **Breathe**: six guided patterns. With live heart rate, Leap measures how far it swings with each breath
-- **Calm mode**: one thing at a time. Built to cut down on compulsive checking
+### 🩸 Cycle tracking
 
-**Health logs**
-- **Medication, food, blood pressure, peak flow** and finger-oximeter checks
-- **Cycle**: a private period log with an estimate for the next one. Off until you turn it on. Not birth control
-- **A 30-day page for your doctor** as a PDF
+Off until you turn it on.
 
-**Yours**
-- **Coach**: optional. It uses your own key for Grok, Claude, ChatGPT or Gemini, and it is off until you add one
-- **Health Connect both ways**: read another wearable in, or send your nights and workouts out
-- **Encrypted backup** on your phone every day
-- **Three themes** (Dark, True black, White), home-screen widgets and a share card
+- **Log in a few taps:** the first and last day of a period, the bleeding from spotting to heavy, and nine symptoms.
+- **See where you are:** your cycle day, a month calendar, your past periods and how long each cycle was.
+- **The next period is a date range, not one date.** Leap uses your last six cycles. Steady cycles give a narrow range. If your cycles differ too much, Leap shows no date and says why.
+- **It fits more than one life:** natural or irregular cycles, hormonal birth control, pregnancy or after birth, perimenopause, or no periods now. Leap makes an estimate only where dates can support one.
+- **Private:** the log stays on your phone. The Coach, notifications and widgets never read it. It goes into your backup only if you switch that on.
+- **Honest:** it is not birth control, and Leap does not guess fertile days.
+
+🔨 *In testing now for a later version:* morning temperature, skin temperature from your strap, and sharing periods with Health Connect. All three are optional.
+
+<details>
+<summary><b>🟢 Recovery and body signals</b></summary>
+
+- **Recovery** uses HRV, resting heart rate, breathing rate, skin temperature and the share of your sleep need you got.
+- It compares you with **your own recent nights**, not with other people. It needs at least 7 nights.
+- **Body check** shows which signals are outside your normal, and what could be the reason.
+- **Stress over months:** your last four weeks next to the three months before.
+- **Energy:** an estimate that fills with sleep and drains with effort, stress and time awake.
+- **VO2 max**, estimated from your heart rate. No running test needed.
+- **Leap Age:** an estimate from 30-day averages. Move a slider to see what one change could do.
+- **Your own score:** choose what counts and how much.
+
+</details>
+
+<details>
+<summary><b>🌙 Sleep</b></summary>
+
+- **Sleep need** changes with your strain, your naps and the sleep you still owe.
+- **Regular sleep:** a 14-day chart and the Sleep Regularity Index, a measure from sleep research.
+- **Plan tonight:** pick a bedtime and see what it could do for tomorrow.
+- **Fix a night:** correct the times when the strap got them wrong.
+- **Night screen:** Home turns dim and simple late in the evening.
+- **Caffeine cut-off:** an estimate of your latest good time for a coffee.
+
+</details>
+
+<details>
+<summary><b>🏃 Training</b></summary>
+
+- **Today's session** comes from your recovery, your last 7 days and the sports you do.
+- **Live workouts:** strain, heart-rate zones and an interval timer. It keeps going with the screen off.
+- **After a workout:** how fast your heart rate came down, next to your usual.
+- **Hands-free voice coach**, with your own Grok key: log sets by voice, and hear when your heart rate is ready for the next set.
+
+</details>
+
+<details>
+<summary><b>🔬 Find out what works for you</b></summary>
+
+- **Journal:** a few taps a day.
+- **Patterns:** what lines up with better sleep and recovery, worked out on your phone. A clue, not proof.
+- **Fair test:** a coin flip picks the days for one habit. The result stays hidden until the end, and Leap tells you how often luck alone would give the same gap.
+- **Tomorrow's forecast:** learned from your own days. It starts after about 40 days with scores.
+- **One-minute lessons:** what a number means and what moves it.
+
+</details>
+
+<details>
+<summary><b>🫁 Health logs</b></summary>
+
+- **Finger oximeter:** oxygen, pulse and the pulse wave, a check of how good the signal was, and your own normal. Supported models connect over Bluetooth.
+- **Peak flow:** morning and evening, zones from your personal best, and the swing between them.
+- **Reliever puffs and air quality**, for people with asthma.
+- **Medication:** what you took, when and which dose. Leap never tells you what to take.
+- **Blood pressure, weight and food.** With your own Grok or Claude key, Leap can estimate a meal from a photo.
+- **For your doctor:** a page with 30 days of numbers, as a PDF.
+
+</details>
+
+<details>
+<summary><b>🧠 Calm, focus and planning</b></summary>
+
+- **Breathing:** guided patterns. With live heart rate, Leap measures how far it swings with each breath.
+- **Calm mode:** one thing at a time. Built to cut down on compulsive checking.
+- **Two short checklists** for morning and evening, always in the same order.
+- **Sounds** for sleep, focus and calm, made by the app itself.
+- **Plan tomorrow:** one main goal. It can go into your calendar or into Superfocus, if you use it.
+
+</details>
+
+<details>
+<summary><b>🔒 Your data</b></summary>
+
+- **Encrypted backup** on your phone every day, with a recovery code for a new phone.
+- **Export everything** as CSV and JSON.
+- **Health Connect both ways:** read another wearable in, or send your nights and workouts out.
+- **Coach** works with Grok, Claude, ChatGPT or Gemini, with your own key. It is off until you add one, and it never gets your cycle log.
+
+</details>
 
 ## How it works
 
