@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="../../releases/latest"><b>⬇ Download Leap</b></a> ·
+  <a href="#what-makes-leap-different">Why Leap</a> ·
   <a href="#see-it-move">See it move</a> ·
   <a href="#getting-started">Get started</a> ·
   <a href="#works-with">Works with</a> ·
@@ -34,6 +35,15 @@
 The goal: **any strap or ring, straight into Leap**, with no helper app in between. [See what works today](#works-with).
 
 No account. No subscription. No server of its own. Leap scores your data on your phone. [PRIVACY.md](PRIVACY.md) lists the few things that can leave it.
+
+## What makes Leap different
+
+- 🧪 **A fair test of your own habits.** A coin flip picks the days, the result stays hidden until the end, and Leap tells you how often luck alone would do the same.
+- 📈 **The accuracy is on this page,** with the test behind it and the weak spots too. [See it](#accuracy-honestly)
+- 🫁 **Finger oximeter, peak flow, reliever puffs and air quality** next to your recovery and sleep.
+- 🩸 **A cycle log that stays on your phone,** and shows no date when it is not sure enough.
+- 🔍 **Every number says what it is:** measured, worked out, or an estimate.
+- ✅ **More than 2,000 automatic tests** check the app before a version goes out.
 
 ## See it move
 
@@ -85,14 +95,6 @@ Some makers keep their device closed. For those, Health Connect stays the way in
 ## Features
 
 Most trackers give you a score. Leap gives you the score, shows you how sure it is, and helps you find out what changes it. Training, sleep, cycle, medication, breathing, food, weather and your doctor's page are in one app, and no part of it costs money.
-
-**A few things we are proud of**
-- 🧪 **A fair test of your own habits.** A coin flip picks the days, the result stays hidden until the end, and Leap tells you how often luck alone would do the same.
-- 📈 **The accuracy is on this page,** with the test behind it and the weak spots too. [See it](#accuracy-honestly)
-- 🫁 **Finger oximeter, peak flow, reliever puffs and air quality** next to your recovery and sleep.
-- 🩸 **A cycle log that stays on your phone,** and shows no date when it is not sure enough.
-- 🔍 **Every number says what it is:** measured, worked out, or an estimate.
-- ✅ **More than 2,000 automatic tests** check the app before a version goes out.
 
 Here is the short tour. [How the deep parts work](#how-deep-it-goes) is below, and [what is being built right now](ROADMAP.md) has its own page.
 
@@ -269,7 +271,9 @@ Leap never talks to Amazfit's servers. It reads the database that [Gadgetbridge]
   </picture>
 </p>
 
-- Leap's formulas were fitted on a long run of real Whoop data and checked on months the fit never saw.
+- Leap's formulas were fitted on about 460 days of real Whoop data from one person, and checked on the 179 days after them, which the fit never saw. The test was run again on December 17, 2026, with the same result.
+- That test used Whoop's own readings. A strap's HRV is noisier: in a test with added noise, the average error was 8.6 points, with 80% in the same zone. Guessing from a 30-day average was off by 15.7.
+- Sleep consistency came within about 6 points of Whoop's, on nights the fit never saw.
 - The Helio Strap's HRV reads about 15% below Whoop's; Leap corrects for it. Resting heart rate matches.
 - The strap misses some awake time and deep sleep. Leap corrects awake time and *estimates* deep sleep, labelled as an estimate.
 - Other wearables: Leap uses each device's own numbers, with no corrections, against your own normal. HRV and sleep stages differ most between brands.
