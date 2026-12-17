@@ -8,6 +8,7 @@
   <a href="#getting-started">Get started</a> ·
   <a href="#works-with">Works with</a> ·
   <a href="#features">Features</a> ·
+  <a href="ROADMAP.md"><b>What's being built</b></a> ·
   <a href="#accuracy-honestly">Accuracy</a> ·
   <a href="PRIVACY.md">Privacy</a>
 </p>
@@ -83,7 +84,17 @@ Some makers keep their device closed. For those, Health Connect stays the way in
 
 ## Features
 
-The short tour first. [How the deep parts work](#how-deep-it-goes) is below.
+Most trackers give you a score. Leap gives you the score, shows you how sure it is, and helps you find out what changes it. Training, sleep, cycle, medication, breathing, food, weather and your doctor's page are in one app, and no part of it costs money.
+
+**A few things we are proud of**
+- 🧪 **A fair test of your own habits.** A coin flip picks the days, the result stays hidden until the end, and Leap tells you how often luck alone would do the same.
+- 📈 **The accuracy is on this page,** with the test behind it and the weak spots too. [See it](#accuracy-honestly)
+- 🫁 **Finger oximeter, peak flow, reliever puffs and air quality** next to your recovery and sleep.
+- 🩸 **A cycle log that stays on your phone,** and shows no date when it is not sure enough.
+- 🔍 **Every number says what it is:** measured, worked out, or an estimate.
+- ✅ **More than 2,000 automatic tests** check the app before a version goes out.
+
+Here is the short tour. [How the deep parts work](#how-deep-it-goes) is below, and [what is being built right now](ROADMAP.md) has its own page.
 
 | | |
 |---|---|
@@ -112,7 +123,7 @@ Off until you turn it on.
 - **Private:** the log stays on your phone. The Coach, notifications and widgets never read it. It goes into your backup only if you switch that on.
 - **Honest:** it is not birth control, and Leap does not guess fertile days.
 
-🔨 *In testing now for a later version:* morning temperature, skin temperature from your strap, and sharing periods with Health Connect. All three are optional.
+🔨 *In testing for a later version:* temperature and sharing with Health Connect. [See the roadmap](ROADMAP.md).
 
 <details>
 <summary><b>🟢 Recovery and body signals</b></summary>
@@ -193,6 +204,14 @@ Off until you turn it on.
 - **Coach** works with Grok, Claude, ChatGPT or Gemini, with your own key. It is off until you add one, and it never gets your cycle log.
 
 </details>
+
+## Being built right now
+
+- 🔨 **The Helio Strap straight into Leap,** without Gadgetbridge
+- 🔨 **Whoop 4.0 and 5.0 straight into Leap.** Testers wanted
+- 🔨 **A more accurate cycle estimate,** with temperature and ovulation tests
+
+The [roadmap](ROADMAP.md) shows how far each one is and what comes after.
 
 ## How it works
 
