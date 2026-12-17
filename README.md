@@ -278,7 +278,7 @@ Leap never talks to Amazfit's servers. It reads the database that [Gadgetbridge]
 - The strap misses some awake time and deep sleep. Leap corrects awake time and *estimates* deep sleep, labelled as an estimate.
 - Other wearables: Leap uses each device's own numbers, with no corrections, against your own normal. HRV and sleep stages differ most between brands.
 - Live HRV is not possible **with the Helio Strap**: it sends heart rate about once a second, without beat-to-beat timing. Pair a chest strap instead (Settings → Live heart rate from) and Leap reads real beat-to-beat intervals, so live HRV works.
-- The strap keeps only a few weeks of data. Sync at least every 2–3 days.
+- Sync the strap once a day. It keeps sleep for weeks, but tests by others found that its minute-by-minute data may last only about two days.
 
 ## Privacy
 

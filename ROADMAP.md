@@ -18,7 +18,7 @@ This page shows what the developer works on now. It changes when the work change
 | ✅ | Watches and rings through Health Connect | Works |
 | ✅ | Live heart rate from standard Bluetooth straps | Works |
 | ✅ | Helio Strap through Gadgetbridge | Works |
-| 🔨 | **Helio Strap without Gadgetbridge** | The first read-only test is ready. Next is the first try on a real strap. After that: reading your nights, then the wake buzz |
+| 🔨 | **Helio Strap without Gadgetbridge** | The first read-only test is ready, and so is the part that understands the strap's stored nights. Next is the first try on a real strap. After that comes the wake buzz |
 | 🔨 | **Whoop 4.0 and 5.0 without the Whoop app's servers** | The read-only link is written, but it was never tried on a real strap. A small separate test app comes first |
 | 💡 | More bands and rings | We are checking which ones allow it. Some makers keep their device closed, and for those Health Connect stays the way in |
 
